@@ -1,0 +1,28 @@
+remote_theme: simplonco/simplonline-ressources-jekyll-theme
+
+title: "React Basics 08 - Pokédex - Le CSS dans React"
+description: "Appliquer du style CSS à des composants React en expérimentant plusieurs techniques"
+github_org: simplonco
+lang: fr
+
+show_toc: true
+
+readme_index:
+  with_frontmatter: true
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  auto_ids: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+plugins:
+  - jekyll-readme-index
+  - jekyll-remote-theme
+  - jekyll-stepper
